@@ -38,3 +38,6 @@ Basic Ops:
  * Start at a root, get list of active blocks.
  * If root has changed, data will be out of date.
 
+# Many Roots
+
+The merge strategy is currently order-independent. 
