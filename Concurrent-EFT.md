@@ -6,6 +6,7 @@ Basic Ops:
  * Get
  * Del
  * Merge
+ * Gc
 
 ## Put 
 
@@ -27,5 +28,13 @@ Basic Ops:
 
 ## Merge
 
- * 
+ * Read root A, read root B (conflicting?)
+ * Read tree and blocks (read-immutable)
+ * Write merge (write-new).
+ * Write root A+B (conflicting?)
+
+## GC
+
+ * Start at a root, get list of active blocks.
+ * If root has changed, data will be out of date.
 
