@@ -40,4 +40,4 @@ Basic Ops:
 
 # Many Roots
 
-The merge strategy is currently order-independent. 
+The merge strategy is currently order-independent. Regardless of merge order, the most recent event for each path will win. This means that everything can be implemented conflict-free by simply allowing every change to produce a new root, and then eliminating excess roots by merging.
